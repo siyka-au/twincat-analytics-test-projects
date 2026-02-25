@@ -1,0 +1,153 @@
+<?xml version="1.0"?>
+<TcSmProject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2012/07/TcSmProject" TcSmVersion="1.0" TcVersion="3.1.4026.20">
+	<Project ProjectGUID="{95F938F9-6986-48A1-87B5-D6EF5AD7DEC3}" TargetNetId="199.4.42.250.1.1" Target64Bit="true" ShowHideConfigurations="#x1c7">
+		<System>
+			<Tasks>
+				<Task Id="3" Priority="20" CycleTime="100000" AmsPort="350" AdtTasks="true">
+					<Name>PlcTask</Name>
+				</Task>
+			</Tasks>
+		</System>
+		<Plc>
+			<Project GUID="{B065C206-E1FC-415D-8A36-0C13098DA0A2}" Name="SimpleTypeTest" PrjFilePath="SimpleTypeTest.plcproj" TmcFilePath="SimpleTypeTest.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{97193D01-3480-68FE-CCED-75CEF1661F74}">
+					<Name>SimpleTypeTest Instance</Name>
+					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
+					<Contexts>
+						<Context>
+							<Id>0</Id>
+							<Name>PlcTask</Name>
+							<ManualConfig>
+								<OTCID>#x02010030</OTCID>
+							</ManualConfig>
+							<Priority>20</Priority>
+							<CycleTime>10000000</CycleTime>
+						</Context>
+					</Contexts>
+					<TaskPouOids>
+						<TaskPouOid Prio="20" OTCID="#x08502001"/>
+					</TaskPouOids>
+				</Instance>
+			</Project>
+		</Plc>
+		<Analytics ConfigVersion="1.5">
+			<Name>ANALYTICS</Name>
+			<ImageId>437</ImageId>
+			<Config>
+				<StreamTargets>
+					<StreamTargetItem Id="0599c109-14f6-4eac-a183-85f752ca8781">
+						<Name>local-mqtt</Name>
+						<Type>MQTT</Type>
+						<Directory>%TC_BOOTPRJPATH%</Directory>
+						<MqttConnectionSettings>
+							<Broker>127.0.0.1</Broker>
+							<BrokerPort>1883</BrokerPort>
+							<UserID/>
+							<WithCertificates>false</WithCertificates>
+							<CA_Certificate/>
+							<Cert_Certificate/>
+							<Key_Certificate/>
+							<CommunicationTimeout>30000000</CommunicationTimeout>
+							<KeepAlivePeriod>600000000</KeepAlivePeriod>
+							<TcpBufferSize>32768</TcpBufferSize>
+							<SecurityType>NO_SECURITY</SecurityType>
+							<Insecure>false</Insecure>
+							<IgnoreExpiration>false</IgnoreExpiration>
+							<IsPskIdCaseSensitive>false</IsPskIdCaseSensitive>
+							<IgnoreCnMismatch>false</IgnoreCnMismatch>
+							<TargetPaths>false</TargetPaths>
+							<PskMode>HexKey</PskMode>
+						</MqttConnectionSettings>
+						<TimeType>None</TimeType>
+					</StreamTargetItem>
+					<StreamTargetItem Id="4d6f74c5-cdfe-4d7a-9247-7b240adfebfd">
+						<Name>vm-host-mqtt</Name>
+						<Type>MQTT</Type>
+						<Directory>%TC_BOOTPRJPATH%</Directory>
+						<MqttConnectionSettings>
+							<Broker>192.168.122.1</Broker>
+							<BrokerPort>1883</BrokerPort>
+							<UserID/>
+							<PasswordCrypted/>
+							<WithCertificates>false</WithCertificates>
+							<CA_Certificate/>
+							<Cert_Certificate/>
+							<Key_Certificate/>
+							<Key_PwdCrypted/>
+							<CommunicationTimeout>30000000</CommunicationTimeout>
+							<KeepAlivePeriod>600000000</KeepAlivePeriod>
+							<TcpBufferSize>32768</TcpBufferSize>
+							<SecurityType>NO_SECURITY</SecurityType>
+							<Insecure>false</Insecure>
+							<IgnoreExpiration>false</IgnoreExpiration>
+							<IsPskIdCaseSensitive>false</IsPskIdCaseSensitive>
+							<IgnoreCnMismatch>false</IgnoreCnMismatch>
+							<TargetPaths>false</TargetPaths>
+							<Psk_PwdCrypted/>
+							<Psk_KeyCrypted/>
+							<PskMode>HexKey</PskMode>
+						</MqttConnectionSettings>
+						<TimeType>None</TimeType>
+					</StreamTargetItem>
+				</StreamTargets>
+				<ActivateAlyLogger>true</ActivateAlyLogger>
+			</Config>
+			<StreamContext AdiOid="#x08502000" CallerOid="#x08502001" Category="0">
+				<Name>SimpleTypeTest Instance - PlcTask (PLC)</Name>
+				<ImageId>438</ImageId>
+				<Config>
+					<StreamContextProps/>
+				</Config>
+				<Stream Id="#x02040001" oid="#x2040001" eventBased="false">
+					<Name>CyclicStream 1</Name>
+					<ImageId>439</ImageId>
+					<Config>
+						<AutostartStream>true</AutostartStream>
+						<SamplingDivider>1</SamplingDivider>
+						<SamplesPerBuffer>32</SamplesPerBuffer>
+						<TargetId>0599c109-14f6-4eac-a183-85f752ca8781</TargetId>
+						<BuffersPerFile>32</BuffersPerFile>
+						<UseRingbuffer>true</UseRingbuffer>
+						<FilesPerRingbuffer>2</FilesPerRingbuffer>
+						<QueueMessages>true</QueueMessages>
+						<MqttBuffersPerQueue>100</MqttBuffersPerQueue>
+						<MqttQueueInFile>false</MqttQueueInFile>
+						<MainTopic/>
+						<ClientID>199.4.42.250.1.1_SimpleTypeTest Instance - PlcTask (PLC)_CyclicStream 1_0x00000000</ClientID>
+						<SymbolNames>TWFpbi52YXJfYm9vbABNYWluLnZhcl9zaW50AE1haW4udmFyX2ludABNYWluLnZhcl9kaW50AE1haW4udmFyX2xpbnQATWFpbi52YXJfdXNpbnQATWFpbi52YXJfYnl0ZQBNYWluLnZhcl91aW50AE1haW4udmFyX3VkaW50AE1haW4udmFyX3VsaW50AE1haW4udmFyX3dvcmQATWFpbi52YXJfZHdvcmQATWFpbi52YXJfbHdvcmQATWFpbi52YXJfcmVhbABNYWluLnZhcl90aW1lAE1haW4udmFyX2xyZWFsAE1haW4udmFyX3N0cmluZwBNYWluLnZhcl9zdHJpbmdfc2hvcnQATWFpbi52YXJfc3RyaW5nX2xvbmcATWFpbi52YXJfd3N0cmluZwBNYWluLnZhcl93c3RyaW5nX3Nob3J0AE1haW4udmFyX3dzdHJpbmdfbG9uZwBNYWluLnZhcl9kYXRlAE1haW4udmFyX2RhdGVfYW5kX3RpbWUATWFpbi52YXJfdGltZV9vZl9kYXkATWFpbi52YXJfbHRpbWUATWFpbi52YXJfYXJyYXlfb2ZfYm9vbABNYWluLnZhcl9hcnJheV9vZl9zaW50AE1haW4udmFyX2FycmF5X29mX2ludABNYWluLnZhcl9hcnJheV9vZl9kaW50AE1haW4udmFyX2FycmF5X29mX2xpbnQATWFpbi52YXJfYXJyYXlfb2ZfdXNpbnQATWFpbi52YXJfYXJyYXlfb2ZfdWludABNYWluLnZhcl9hcnJheV9vZl91ZGludABNYWluLnZhcl9hcnJheV9vZl9ieXRlAE1haW4udmFyX2FycmF5X29mX3VsaW50AE1haW4udmFyX2FycmF5X29mX3dvcmQATWFpbi52YXJfYXJyYXlfb2ZfZHdvcmQATWFpbi52YXJfYXJyYXlfb2ZfbHdvcmQATWFpbi52YXJfYXJyYXlfb2ZfcmVhbABNYWluLnZhcl9hcnJheV9vZl9scmVhbABNYWluLnZhcl9hcnJheV9vZl9zdHJpbmcATWFpbi52YXJfYXJyYXlfb2Zfd3N0cmluZwBNYWluLnZhcl9hcnJheV9vZl90aW1lAA==</SymbolNames>
+						<StreamProps/>
+						<VnImageName/>
+						<EnableVnImageLogging>false</EnableVnImageLogging>
+						<MaxVnImageSize>3000000</MaxVnImageSize>
+						<CopyTmiToTarget>false</CopyTmiToTarget>
+						<BackupOnStart>false</BackupOnStart>
+						<UseBackupTrigger>false</UseBackupTrigger>
+						<UseBackupPathOption>false</UseBackupPathOption>
+						<BackupPath>%TC_BOOTPRJPATH%</BackupPath>
+						<BackupDirectory>%TC_BOOTPRJPATH%</BackupDirectory>
+						<BackupFilePrefix/>
+						<CompressionMode>1</CompressionMode>
+						<TriggerDelayTimeTuple>
+							<Value>0</Value>
+							<Mode>Seconds</Mode>
+						</TriggerDelayTimeTuple>
+						<PreTriggerTimeTuple>
+							<Value>0</Value>
+							<Mode>Seconds</Mode>
+						</PreTriggerTimeTuple>
+						<BackupConditionSettings>
+							<IsRhsEnabled>false</IsRhsEnabled>
+							<IsExpertMode>false</IsExpertMode>
+							<SelectedSymbolLhs/>
+							<SelectedSymbolRhs/>
+							<SelectedOperator>None</SelectedOperator>
+							<FlagValue>0</FlagValue>
+							<FreeTextCondition/>
+						</BackupConditionSettings>
+						<CompressionWidth>8</CompressionWidth>
+					</Config>
+				</Stream>
+			</StreamContext>
+		</Analytics>
+	</Project>
+</TcSmProject>
