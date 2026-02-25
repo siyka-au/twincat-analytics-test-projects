@@ -10,7 +10,7 @@
 		</System>
 		<Plc>
 			<Project GUID="{B065C206-E1FC-415D-8A36-0C13098DA0A2}" Name="SimpleTypeTest" PrjFilePath="SimpleTypeTest.plcproj" TmcFilePath="SimpleTypeTest.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
-				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{97193D01-3480-68FE-CCED-75CEF1661F74}">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{97193D01-3480-68FE-CCED-75CEF1661F74}" TmcPath="SimpleTypeTest.tmc">
 					<Name>SimpleTypeTest Instance</Name>
 					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
 					<Contexts>
@@ -105,7 +105,7 @@
 						<AutostartStream>true</AutostartStream>
 						<SamplingDivider>1</SamplingDivider>
 						<SamplesPerBuffer>32</SamplesPerBuffer>
-						<TargetId>0599c109-14f6-4eac-a183-85f752ca8781</TargetId>
+						<TargetId>4d6f74c5-cdfe-4d7a-9247-7b240adfebfd</TargetId>
 						<BuffersPerFile>32</BuffersPerFile>
 						<UseRingbuffer>true</UseRingbuffer>
 						<FilesPerRingbuffer>2</FilesPerRingbuffer>
