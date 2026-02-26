@@ -1,0 +1,153 @@
+<?xml version="1.0"?>
+<TcSmProject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2012/07/TcSmProject" TcSmVersion="1.0" TcVersion="3.1.4026.20">
+	<Project ProjectGUID="{445FD7AC-EED0-4A55-A89F-03FE86FAC45D}" TargetNetId="199.4.42.250.1.1" Target64Bit="true" ShowHideConfigurations="#x1c7">
+		<System>
+			<Tasks>
+				<Task Id="3" Priority="20" CycleTime="100000" AmsPort="350" AdtTasks="true">
+					<Name>PlcTask</Name>
+				</Task>
+			</Tasks>
+		</System>
+		<Plc>
+			<Project GUID="{5A83DD4A-B6B2-45A1-A4E4-D7EB3ADCC532}" Name="ArrayAccessTest" PrjFilePath="ArrayAccessTest.plcproj" TmcFilePath="ArrayAccessTest.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{009661BF-E397-D447-5EB5-4AA5258472D3}">
+					<Name>ArrayAccessTest Instance</Name>
+					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
+					<Contexts>
+						<Context>
+							<Id>0</Id>
+							<Name>PlcTask</Name>
+							<ManualConfig>
+								<OTCID>#x02010030</OTCID>
+							</ManualConfig>
+							<Priority>20</Priority>
+							<CycleTime>10000000</CycleTime>
+						</Context>
+					</Contexts>
+					<TaskPouOids>
+						<TaskPouOid Prio="20" OTCID="#x08502001"/>
+					</TaskPouOids>
+				</Instance>
+			</Project>
+		</Plc>
+		<Analytics ConfigVersion="1.5">
+			<Name>ANALYTICS</Name>
+			<ImageId>437</ImageId>
+			<Config>
+				<StreamTargets>
+					<StreamTargetItem Id="bf99eb8c-6465-4d4c-bd23-ae5014965ef1">
+						<Name>local-mqtt</Name>
+						<Type>MQTT</Type>
+						<Directory>%TC_BOOTPRJPATH%</Directory>
+						<MqttConnectionSettings>
+							<Broker>127.0.0.1</Broker>
+							<BrokerPort>1883</BrokerPort>
+							<UserID/>
+							<WithCertificates>false</WithCertificates>
+							<CA_Certificate/>
+							<Cert_Certificate/>
+							<Key_Certificate/>
+							<CommunicationTimeout>30000000</CommunicationTimeout>
+							<KeepAlivePeriod>600000000</KeepAlivePeriod>
+							<TcpBufferSize>32768</TcpBufferSize>
+							<SecurityType>NO_SECURITY</SecurityType>
+							<Insecure>false</Insecure>
+							<IgnoreExpiration>false</IgnoreExpiration>
+							<IsPskIdCaseSensitive>false</IsPskIdCaseSensitive>
+							<IgnoreCnMismatch>false</IgnoreCnMismatch>
+							<TargetPaths>false</TargetPaths>
+							<PskMode>HexKey</PskMode>
+						</MqttConnectionSettings>
+						<TimeType>None</TimeType>
+					</StreamTargetItem>
+					<StreamTargetItem Id="ffcfb57f-bb41-4235-8a1e-d0a431ba4c8b">
+						<Name>vm-host-mqtt</Name>
+						<Type>MQTT</Type>
+						<Directory>%TC_BOOTPRJPATH%</Directory>
+						<MqttConnectionSettings>
+							<Broker>192.168.122.1</Broker>
+							<BrokerPort>1883</BrokerPort>
+							<UserID/>
+							<PasswordCrypted/>
+							<WithCertificates>false</WithCertificates>
+							<CA_Certificate/>
+							<Cert_Certificate/>
+							<Key_Certificate/>
+							<Key_PwdCrypted/>
+							<CommunicationTimeout>30000000</CommunicationTimeout>
+							<KeepAlivePeriod>600000000</KeepAlivePeriod>
+							<TcpBufferSize>32768</TcpBufferSize>
+							<SecurityType>NO_SECURITY</SecurityType>
+							<Insecure>false</Insecure>
+							<IgnoreExpiration>false</IgnoreExpiration>
+							<IsPskIdCaseSensitive>false</IsPskIdCaseSensitive>
+							<IgnoreCnMismatch>false</IgnoreCnMismatch>
+							<TargetPaths>false</TargetPaths>
+							<Psk_PwdCrypted/>
+							<Psk_KeyCrypted/>
+							<PskMode>HexKey</PskMode>
+						</MqttConnectionSettings>
+						<TimeType>None</TimeType>
+					</StreamTargetItem>
+				</StreamTargets>
+				<ActivateAlyLogger>true</ActivateAlyLogger>
+			</Config>
+			<StreamContext AdiOid="#x08502000" CallerOid="#x08502001" Category="0">
+				<Name>ArrayAccessTest Instance - PlcTask (PLC)</Name>
+				<ImageId>438</ImageId>
+				<Config>
+					<StreamContextProps/>
+				</Config>
+				<Stream Id="#x02040001" oid="#x2040001" eventBased="false">
+					<Name>CyclicStream 1</Name>
+					<ImageId>439</ImageId>
+					<Config>
+						<AutostartStream>true</AutostartStream>
+						<SamplingDivider>1</SamplingDivider>
+						<SamplesPerBuffer>32</SamplesPerBuffer>
+						<TargetId>ffcfb57f-bb41-4235-8a1e-d0a431ba4c8b</TargetId>
+						<BuffersPerFile>32</BuffersPerFile>
+						<UseRingbuffer>true</UseRingbuffer>
+						<FilesPerRingbuffer>2</FilesPerRingbuffer>
+						<QueueMessages>true</QueueMessages>
+						<MqttBuffersPerQueue>100</MqttBuffersPerQueue>
+						<MqttQueueInFile>false</MqttQueueInFile>
+						<MainTopic/>
+						<ClientID>199.4.42.250.1.1_ArrayAccessTest Instance - PlcTask (PLC)_CyclicStream 1_0x00000000</ClientID>
+						<SymbolNames>TWFpbi5tYXN0ZXJfY291bnQATWFpbi52YXJfYXJyYXlfaW50AE1haW4udmFyX2FycmF5X3JlYWwATWFpbi5zdW1faW50AE1haW4ubWF4X3JlYWwATWFpbi52YXJfYXJyYXlfc3RyaW5nAE1haW4uX2kA</SymbolNames>
+						<StreamProps/>
+						<VnImageName/>
+						<EnableVnImageLogging>false</EnableVnImageLogging>
+						<MaxVnImageSize>3000000</MaxVnImageSize>
+						<CopyTmiToTarget>false</CopyTmiToTarget>
+						<BackupOnStart>false</BackupOnStart>
+						<UseBackupTrigger>false</UseBackupTrigger>
+						<UseBackupPathOption>false</UseBackupPathOption>
+						<BackupPath>%TC_BOOTPRJPATH%\Analytics\Backup</BackupPath>
+						<BackupDirectory>%TC_BOOTPRJPATH%\Analytics\Backup</BackupDirectory>
+						<BackupFilePrefix/>
+						<CompressionMode>1</CompressionMode>
+						<TriggerDelayTimeTuple>
+							<Value>0</Value>
+							<Mode>Seconds</Mode>
+						</TriggerDelayTimeTuple>
+						<PreTriggerTimeTuple>
+							<Value>0</Value>
+							<Mode>Seconds</Mode>
+						</PreTriggerTimeTuple>
+						<BackupConditionSettings>
+							<IsRhsEnabled>false</IsRhsEnabled>
+							<IsExpertMode>false</IsExpertMode>
+							<SelectedSymbolLhs/>
+							<SelectedSymbolRhs/>
+							<SelectedOperator>None</SelectedOperator>
+							<FlagValue>0</FlagValue>
+							<FreeTextCondition/>
+						</BackupConditionSettings>
+						<CompressionWidth>8</CompressionWidth>
+					</Config>
+				</Stream>
+			</StreamContext>
+		</Analytics>
+	</Project>
+</TcSmProject>

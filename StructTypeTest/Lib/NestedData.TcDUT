@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="NestedData" Id="{7e7abd5f-9166-4963-924f-e811aab3b398}">
+    <Declaration><![CDATA[TYPE NestedData :
+STRUCT
+    // Level-2: (master_count - 500)^2 — always non-negative
+    counter : DINT;
+    // Level-2: TRUE whenever counter ≠ 0, i.e. master_count ≠ 500
+    active  : BOOL;
+END_STRUCT
+END_TYPE]]></Declaration>
+  </DUT>
+</TcPlcObject>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="SensorReading" Id="{55fb4dd5-009a-48f9-9f90-278066117efb}">
+    <Declaration><![CDATA[TYPE SensorReading :
+STRUCT
+    raw     : UDINT;        // Level-1: = master_count
+    scaled  : REAL;         // Level-1: = UDINT_TO_REAL(master_count) / 100.0
+    signed  : DINT;         // Level-1: = UDINT_TO_DINT(master_count) - 500
+    flag    : BOOL;         // Level-1: = (raw > 100)
+    label   : STRING(20);   // Level-1: = 'Reading#' + UDINT_TO_STRING(master_count)
+    inner   : NestedData;   // Level-2: populated from level-1 fields above
+END_STRUCT
+END_TYPE]]></Declaration>
+  </DUT>
+</TcPlcObject>
