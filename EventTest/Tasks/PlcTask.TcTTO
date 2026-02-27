@@ -5,7 +5,7 @@
     <CycleTime>10000</CycleTime>
     <Priority>21</Priority>
     <PouCall>
-      <Name>Main</Name>
+      <Name>EventTest</Name>
     </PouCall>
     <TaskFBGuid>{1c1215f3-0c4f-410a-96ee-8609591e4a7e}</TaskFBGuid>
     <Fb_init>{f7dc7d77-bc01-41ef-bcef-c7cba4fac1c7}</Fb_init>

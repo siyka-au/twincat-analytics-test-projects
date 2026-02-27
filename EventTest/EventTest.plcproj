@@ -18,7 +18,7 @@
     <LibraryReferences>{feecb802-ad2f-464d-b491-36e2435854d3}</LibraryReferences>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="Programs\Main.TcPOU">
+    <Compile Include="Programs\EventTest.TcPOU">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Tasks\PlcTask.TcTTO">

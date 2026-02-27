@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TcPlcObject Version="1.1.0.1">
-  <POU Name="Main" Id="{2d048d89-51dd-4285-a628-abb1fdea4d08}" SpecialFunc="None">
+  <POU Name="EventTest" Id="{2d048d89-51dd-4285-a628-abb1fdea4d08}" SpecialFunc="None">
     <Declaration><![CDATA[// TwinCAT Analytics — Event-Based Stream Test Program
 //
 // Purpose:
@@ -62,7 +62,7 @@
 //   desc_sha256:    (fill in after capture)
 // @analytics-fixture:end
 
-PROGRAM Main
+PROGRAM EventTest
 VAR
     // ── Internal cycle sequencer ──────────────────────────────────────────────
     // Underscore prefix: not published as an analytics symbol.

@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <TcSmProject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2012/07/TcSmProject" TcSmVersion="1.0" TcVersion="3.1.4026.20">
-	<Project ProjectGUID="{515428E4-F378-481C-9D5F-95BEDD0C91BC}" Target64Bit="true" ShowHideConfigurations="#x1c7">
+	<Project ProjectGUID="{515428E4-F378-481C-9D5F-95BEDD0C91BC}" TargetNetId="199.4.42.250.1.1" Target64Bit="true" ShowHideConfigurations="#x1c7">
 		<System>
 			<Tasks>
 				<Task Id="3" Priority="20" CycleTime="100000" AmsPort="350" AdtTasks="true">
@@ -13,7 +13,7 @@
 		</System>
 		<Plc>
 			<Project GUID="{7F166C5D-31CB-4F72-89A2-20CFABE53382}" Name="EventTest" PrjFilePath="EventTest.plcproj" TmcFilePath="EventTest.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
-				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{441E1F33-DEF3-E0DF-D312-D5491898E12F}">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{DC6F2433-319A-59D4-3946-03AC6990BA54}">
 					<Name>EventTest Instance</Name>
 					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
 					<Contexts>
@@ -115,9 +115,9 @@
 						<QueueMessages>true</QueueMessages>
 						<MqttBuffersPerQueue>100</MqttBuffersPerQueue>
 						<MqttQueueInFile>false</MqttQueueInFile>
-						<MainTopic/>
-						<ClientID>192.168.122.155.1.1_EventTest Instance - PlcTask (PLC)_CyclicStream 1_0x00000000</ClientID>
-						<SymbolNames>TWFpbi5fY3ljbGVfY291bnQATWFpbi5waGFzZQBNYWluLmV2ZW50X2EATWFpbi5ldmVudF9iAE1haW4uZXZlbnRfdG9nZ2xlAE1haW4uc3RhdGVfbGFiZWwATWFpbi5zdGF0aWNfaW50AE1haW4uc3RhdGljX3JlYWwATWFpbi5zdGF0aWNfc3RyAA==</SymbolNames>
+						<MainTopic>Devices/EventTest</MainTopic>
+						<ClientID>192.168.122.111.1.1_EventTest Instance - PlcTask (PLC)_CyclicStream 1_0x00000000</ClientID>
+						<SymbolNames>RXZlbnRUZXN0LmV2ZW50X2EARXZlbnRUZXN0LmV2ZW50X2IARXZlbnRUZXN0LmV2ZW50X3RvZ2dsZQBFdmVudFRlc3QucGhhc2UARXZlbnRUZXN0LnN0YXRlX2xhYmVsAEV2ZW50VGVzdC5zdGF0aWNfaW50AEV2ZW50VGVzdC5zdGF0aWNfcmVhbABFdmVudFRlc3Quc3RhdGljX3N0cgA=</SymbolNames>
 						<StreamProps/>
 						<VnImageName/>
 						<EnableVnImageLogging>false</EnableVnImageLogging>
