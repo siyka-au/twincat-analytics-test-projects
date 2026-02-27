@@ -5,7 +5,7 @@
     <CycleTime>10000</CycleTime>
     <Priority>20</Priority>
     <PouCall>
-      <Name>Main</Name>
+      <Name>SimpleTypeTest</Name>
     </PouCall>
     <TaskFBGuid>{7b8400e7-4e4a-4bd3-a3c9-0bb347fef0bf}</TaskFBGuid>
     <Fb_init>{ad5de693-1480-40ac-87ab-9e2eb96e5942}</Fb_init>

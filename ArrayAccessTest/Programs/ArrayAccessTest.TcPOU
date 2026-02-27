@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TcPlcObject Version="1.1.0.1">
-  <POU Name="Main" Id="{3bfbf7dc-4b6a-4fec-afd8-aab0c07a6550}" SpecialFunc="None">
+  <POU Name="ArrayAccessTest" Id="{3bfbf7dc-4b6a-4fec-afd8-aab0c07a6550}" SpecialFunc="None">
     <Declaration><![CDATA[// TwinCAT Analytics — Array Access Test Program
 //
 // Purpose:
@@ -43,46 +43,39 @@
 //         sum_int=1360, max_real=10.0
 //   N=240:int[0]=240,int[15]=3600  (3600 fits INT; 241*16=3856 also fits)
 //   N=4096:int[0]=4096,int[7]=32768 wraps to -32768 (natural INT overflow)
-//
-// ── Fixture cross-references ──────────────────────────────────────────────────
-//
-// @analytics-fixture:begin
-//   capture_dir:    ../internal/parser/testdata/(fill in after capture)
-//   timestamp:      (fill in after capture)
-//   captured_at:    (fill in after capture)
-//   symbols_sha256: (fill in after capture)
-//   desc_sha256:    (fill in after capture)
-// @analytics-fixture:end
 
-PROGRAM Main
+// @runner base-topic: Devices/ArrayAccessTest/CyclicStream_1
+// @runner sentinel:   ArrayAccessTest.nMaster
+
+PROGRAM ArrayAccessTest
 VAR
     // ── Master counter ────────────────────────────────────────────────────────
-    master_count : UDINT := 0;
+    master_count        : UDINT := 0;
 
     // ── Level-1: numeric arrays ───────────────────────────────────────────────
     // 16 elements, zero-indexed.
     // var_array_int[i]  = INT(master_count * (i+1))
-    var_array_int : ARRAY[0..15] OF INT;
+    var_array_int       : ARRAY[0..15] OF INT;
 
     // var_array_real[i] = REAL(master_count) / REAL(i+1)
-    var_array_real : ARRAY[0..15] OF REAL;
+    var_array_real      : ARRAY[0..15] OF REAL;
 
     // ── Level-2: aggregates derived from arrays ───────────────────────────────
     // Sum of all INT elements.  DINT avoids premature overflow for moderate N.
-    sum_int : DINT;
+    sum_int             : DINT;
     // Maximum of all REAL elements.  = var_array_real[0] = REAL(master_count).
-    max_real : REAL;
+    max_real            : REAL;
 
     // ── Static: string array ──────────────────────────────────────────────────
     // Initialised once; never mutated.  Provides a deterministic STRING array
     // fixture independent of cycle timing.
-    var_array_string : ARRAY[0..7] OF STRING(10) := [
+    var_array_string    : ARRAY[0..7] OF STRING(10) := [
         'Item0', 'Item1', 'Item2', 'Item3',
         'Item4', 'Item5', 'Item6', 'Item7'
     ];
 
     // ── Internal loop variable (not an analytics output) ─────────────────────
-    _i : INT := 0;
+    _i                  : INT := 0;
 END_VAR]]></Declaration>
     <Implementation>
       <ST><![CDATA[// ─────────────────────────────────────────────────────────────────────────────
@@ -95,7 +88,7 @@ master_count := master_count + 1;
 // ── Level-1: fill integer array ───────────────────────────────────────────────
 // Element i = N * (i+1).  INT overflow wraps naturally (two's-complement).
 FOR _i := 0 TO 15 DO
-    var_array_int[_i] := UDINT_TO_INT(master_count * (_i + 1));
+    var_array_int[_i] := UDINT_TO_INT(master_count * INT_TO_UDINT(_i + 1));
 END_FOR
 
 // ── Level-1: fill real array ──────────────────────────────────────────────────

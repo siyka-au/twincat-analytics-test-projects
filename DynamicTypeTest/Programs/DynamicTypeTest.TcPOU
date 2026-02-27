@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TcPlcObject Version="1.1.0.1">
-  <POU Name="Main" Id="{ab748c81-fe5a-4556-a117-59b1f1341406}" SpecialFunc="None">
+  <POU Name="DynamicTypeTest" Id="{ab748c81-fe5a-4556-a117-59b1f1341406}" SpecialFunc="None">
     <Declaration><![CDATA[// TwinCAT Analytics — Dynamic Type Test Program
 //
 // Purpose:
@@ -18,17 +18,11 @@
 //
 //   String, WString, Time, Date, DT and TOD variables are declared with the
 //   same init values as SimpleTypeTest.st but are NOT mutated at runtime.
-//
-// ── Fixture cross-references ──────────────────────────────────────────────────
-//
-// @analytics-fixture:begin
-//   timestamp:      (fill in after capture)
-//   captured_at:    (fill in after capture)
-//   symbols_sha256: (fill in after capture)
-//   desc_sha256:    (fill in after capture)
-// @analytics-fixture:end
 
-PROGRAM Main
+// @runner base-topic: Devices/DynamicTypeTest/CyclicStream_1
+// @runner sentinel:   DynamicTypeTest.nMaster
+
+PROGRAM DynamicTypeTest
 VAR
     // ── Boolean ───────────────────────────────────────────────────────────────
     var_bool        : BOOL  := TRUE;

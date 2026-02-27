@@ -10,7 +10,7 @@
 		</System>
 		<Plc>
 			<Project GUID="{5A83DD4A-B6B2-45A1-A4E4-D7EB3ADCC532}" Name="ArrayAccessTest" PrjFilePath="ArrayAccessTest.plcproj" TmcFilePath="ArrayAccessTest.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
-				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{009661BF-E397-D447-5EB5-4AA5258472D3}">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{90BF880C-8C2B-971B-32AC-F312F915D197}">
 					<Name>ArrayAccessTest Instance</Name>
 					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
 					<Contexts>
@@ -112,9 +112,9 @@
 						<QueueMessages>true</QueueMessages>
 						<MqttBuffersPerQueue>100</MqttBuffersPerQueue>
 						<MqttQueueInFile>false</MqttQueueInFile>
-						<MainTopic/>
+						<MainTopic>Devices/ArrayAccessTest</MainTopic>
 						<ClientID>199.4.42.250.1.1_ArrayAccessTest Instance - PlcTask (PLC)_CyclicStream 1_0x00000000</ClientID>
-						<SymbolNames>TWFpbi5tYXN0ZXJfY291bnQATWFpbi52YXJfYXJyYXlfaW50AE1haW4udmFyX2FycmF5X3JlYWwATWFpbi5zdW1faW50AE1haW4ubWF4X3JlYWwATWFpbi52YXJfYXJyYXlfc3RyaW5nAE1haW4uX2kA</SymbolNames>
+						<SymbolNames>QXJyYXlBY2Nlc3NUZXN0Lm1hc3Rlcl9jb3VudABBcnJheUFjY2Vzc1Rlc3QubWF4X3JlYWwAQXJyYXlBY2Nlc3NUZXN0LnN1bV9pbnQAQXJyYXlBY2Nlc3NUZXN0LnZhcl9hcnJheV9pbnQAQXJyYXlBY2Nlc3NUZXN0LnZhcl9hcnJheV9yZWFsAEFycmF5QWNjZXNzVGVzdC52YXJfYXJyYXlfc3RyaW5nAA==</SymbolNames>
 						<StreamProps/>
 						<VnImageName/>
 						<EnableVnImageLogging>false</EnableVnImageLogging>

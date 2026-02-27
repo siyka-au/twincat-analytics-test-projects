@@ -5,7 +5,7 @@
     <CycleTime>10000</CycleTime>
     <Priority>20</Priority>
     <PouCall>
-      <Name>Main</Name>
+      <Name>ArrayAccessTest</Name>
     </PouCall>
     <TaskFBGuid>{7bcee3a6-a68d-4032-9bae-d62df0642397}</TaskFBGuid>
     <Fb_init>{ff67f217-82f5-4d45-937a-fe32a136c689}</Fb_init>

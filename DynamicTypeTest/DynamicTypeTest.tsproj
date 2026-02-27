@@ -10,7 +10,7 @@
 		</System>
 		<Plc>
 			<Project GUID="{31C55D61-7744-4C11-8481-C282D60D9A5E}" Name="DynamicTypeTest" PrjFilePath="DynamicTypeTest.plcproj" TmcFilePath="DynamicTypeTest.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
-				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{BD319F16-2836-E054-B35A-CA4931B6B0C9}" TmcPath="DynamicTypeTest.tmc">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{C9786CB7-7AF7-275D-2837-A0CE172F2EE6}" TmcPath="DynamicTypeTest.tmc">
 					<Name>DynamicTypeTest Instance</Name>
 					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
 					<Contexts>
@@ -112,9 +112,9 @@
 						<QueueMessages>true</QueueMessages>
 						<MqttBuffersPerQueue>100</MqttBuffersPerQueue>
 						<MqttQueueInFile>false</MqttQueueInFile>
-						<MainTopic/>
+						<MainTopic>Devices/DynamicTypeTest</MainTopic>
 						<ClientID>199.4.42.250.1.1_DynamicTypeTest Instance - PlcTask (PLC)_CyclicStream 1_0x00000000</ClientID>
-						<SymbolNames>TWFpbi52YXJfYm9vbABNYWluLnZhcl9zaW50AE1haW4udmFyX2ludABNYWluLnZhcl9kaW50AE1haW4udmFyX2xpbnQATWFpbi52YXJfdXNpbnQATWFpbi52YXJfYnl0ZQBNYWluLnZhcl91aW50AE1haW4udmFyX3VkaW50AE1haW4udmFyX3VsaW50AE1haW4udmFyX3dvcmQATWFpbi52YXJfZHdvcmQATWFpbi52YXJfbHdvcmQATWFpbi52YXJfcmVhbABNYWluLnZhcl90aW1lAE1haW4udmFyX2xyZWFsAE1haW4udmFyX3N0cmluZwBNYWluLnZhcl9zdHJpbmdfc2hvcnQATWFpbi52YXJfc3RyaW5nX2xvbmcATWFpbi52YXJfd3N0cmluZwBNYWluLnZhcl93c3RyaW5nX3Nob3J0AE1haW4udmFyX3dzdHJpbmdfbG9uZwBNYWluLnZhcl9kYXRlAE1haW4udmFyX2RhdGVfYW5kX3RpbWUATWFpbi52YXJfdGltZV9vZl9kYXkATWFpbi52YXJfbHRpbWUATWFpbi5fdF9yZWFsAE1haW4uX2N5Y2xlX3MATWFpbi5fdF9scmVhbABNYWluLl9UV09fUEkATWFpbi5fVF9GQVNUAE1haW4uX1RXT19QSV9MUgBNYWluLl9UX1NMT1cA</SymbolNames>
+						<SymbolNames>RHluYW1pY1R5cGVUZXN0LnZhcl9ib29sAER5bmFtaWNUeXBlVGVzdC52YXJfc2ludABEeW5hbWljVHlwZVRlc3QudmFyX2ludABEeW5hbWljVHlwZVRlc3QudmFyX2RpbnQARHluYW1pY1R5cGVUZXN0LnZhcl9saW50AER5bmFtaWNUeXBlVGVzdC52YXJfdXNpbnQARHluYW1pY1R5cGVUZXN0LnZhcl9ieXRlAER5bmFtaWNUeXBlVGVzdC52YXJfdWludABEeW5hbWljVHlwZVRlc3QudmFyX3VkaW50AER5bmFtaWNUeXBlVGVzdC52YXJfdWxpbnQARHluYW1pY1R5cGVUZXN0LnZhcl93b3JkAER5bmFtaWNUeXBlVGVzdC52YXJfZHdvcmQARHluYW1pY1R5cGVUZXN0LnZhcl9sd29yZABEeW5hbWljVHlwZVRlc3QudmFyX3JlYWwARHluYW1pY1R5cGVUZXN0LnZhcl90aW1lAER5bmFtaWNUeXBlVGVzdC52YXJfbHJlYWwARHluYW1pY1R5cGVUZXN0LnZhcl9zdHJpbmcARHluYW1pY1R5cGVUZXN0LnZhcl9zdHJpbmdfc2hvcnQARHluYW1pY1R5cGVUZXN0LnZhcl9zdHJpbmdfbG9uZwBEeW5hbWljVHlwZVRlc3QudmFyX3dzdHJpbmcARHluYW1pY1R5cGVUZXN0LnZhcl93c3RyaW5nX3Nob3J0AER5bmFtaWNUeXBlVGVzdC52YXJfd3N0cmluZ19sb25nAER5bmFtaWNUeXBlVGVzdC52YXJfZGF0ZQBEeW5hbWljVHlwZVRlc3QudmFyX2RhdGVfYW5kX3RpbWUARHluYW1pY1R5cGVUZXN0LnZhcl90aW1lX29mX2RheQBEeW5hbWljVHlwZVRlc3QudmFyX2x0aW1lAER5bmFtaWNUeXBlVGVzdC5fdF9yZWFsAER5bmFtaWNUeXBlVGVzdC5fY3ljbGVfcwBEeW5hbWljVHlwZVRlc3QuX3RfbHJlYWwARHluYW1pY1R5cGVUZXN0Ll9UV09fUEkARHluYW1pY1R5cGVUZXN0Ll9UX0ZBU1QARHluYW1pY1R5cGVUZXN0Ll9UV09fUElfTFIARHluYW1pY1R5cGVUZXN0Ll9UX1NMT1cA</SymbolNames>
 						<StreamProps/>
 						<VnImageName/>
 						<EnableVnImageLogging>false</EnableVnImageLogging>
@@ -123,8 +123,8 @@
 						<BackupOnStart>false</BackupOnStart>
 						<UseBackupTrigger>false</UseBackupTrigger>
 						<UseBackupPathOption>false</UseBackupPathOption>
-						<BackupPath>%TC_BOOTPRJPATH%</BackupPath>
-						<BackupDirectory>%TC_BOOTPRJPATH%</BackupDirectory>
+						<BackupPath>%TC_BOOTPRJPATH%\Analytics\Backup</BackupPath>
+						<BackupDirectory>%TC_BOOTPRJPATH%\Analytics\Backup</BackupDirectory>
 						<BackupFilePrefix/>
 						<CompressionMode>1</CompressionMode>
 						<TriggerDelayTimeTuple>

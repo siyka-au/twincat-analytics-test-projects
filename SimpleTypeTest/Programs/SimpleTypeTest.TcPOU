@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TcPlcObject Version="1.1.0.1">
-  <POU Name="Main" Id="{d0273393-dab7-4593-be21-3fcd9f0ccb15}" SpecialFunc="None">
+  <POU Name="SimpleTypeTest" Id="{d0273393-dab7-4593-be21-3fcd9f0ccb15}" SpecialFunc="None">
     <Declaration><![CDATA[// TwinCAT Analytics — Type Coverage Test Program
 //
 // Purpose:
@@ -34,26 +34,25 @@
 //   - Collect key: value lines between each begin/end pair
 //   - Strip leading "//   " and split on the first ": "
 //
-// Files referenced by each timestamp (in testdata/):
-//   capture-{timestamp}/symbols.yml   — human-editable fixture (YAML)
-//   capture-{timestamp}/symbols.bin   — raw Symbols binary (SHA-256 = symbols_sha256)
-//   capture-{timestamp}/desc.json     — raw Desc JSON      (SHA-256 = desc_sha256)
-//   capture-{timestamp}/data/         — Bin/Tx/Data messages (present when captured)
+// Fields in each block:
+//   capture_dir    — path to the capture directory relative to this .st file,
+//                    e.g. ../../internal/parser/testdata/capture-{timestamp}
+//                    Placeholder value "(fill in after capture)" means no capture yet.
+//   timestamp      — compact UTC timestamp of the capture run (yyMMddHHmm)
+//   captured_at    — ISO 8601 UTC timestamp
+//   symbols_sha256 — hex SHA-256 of capture-{timestamp}/symbols.bin
+//   desc_sha256    — hex SHA-256 of capture-{timestamp}/desc.json
 //
-// @analytics-fixture:begin
-//   timestamp:      202602231148
-//   captured_at:    2026-02-23T11:48:30Z
-//   symbols_sha256: 92fda8e9fb3ce36745b1dacc80b3161818409a4320cb292f2122a591363b9e2c
-//   desc_sha256:    5972bb7f1ac6251db89c474e37d19d165172e77681577001689a39be642b8978
-// @analytics-fixture:end
-// @analytics-fixture:begin
-//   timestamp:      202602231300
-//   captured_at:    2026-02-23T13:00:31Z
-//   symbols_sha256: 92fda8e9fb3ce36745b1dacc80b3161818409a4320cb292f2122a591363b9e2c
-//   desc_sha256:    5972bb7f1ac6251db89c474e37d19d165172e77681577001689a39be642b8978
-// @analytics-fixture:end
+// Files under capture_dir:
+//   symbols.yml   — human-editable fixture (YAML)
+//   symbols.bin   — raw Symbols binary (SHA-256 = symbols_sha256)
+//   desc.json     — raw Desc JSON      (SHA-256 = desc_sha256)
+//   data/         — Bin/Tx/Data messages (present when captured)
 
-PROGRAM Main
+// @runner base-topic: Devices/SimpleTypeTest
+// @runner sentinel:   SimpleTypeTest.var_bool
+
+PROGRAM SimpleTypeTest
 VAR
     // ── Boolean ──────────────────────────────────────────────────────────────
     // AdsDataType = Bit (33)
@@ -162,8 +161,7 @@ END_VAR
 // of whether the variables are used in program logic.
 //
 // Variables are initialised with representative values above. On PLC reset
-// (%MAIN.var_* will be reloaded from the initialisation values).
-]]></Declaration>
+// (%MAIN.var_* will be reloaded from the initialisation values).]]></Declaration>
     <Implementation>
       <ST><![CDATA[]]></ST>
     </Implementation>

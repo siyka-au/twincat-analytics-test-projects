@@ -16,9 +16,15 @@
     <Implicit_KindOfTask>{495cca9b-e0e0-4386-978f-8d76cb701074}</Implicit_KindOfTask>
     <Implicit_Jitter_Distribution>{68120e28-52b5-4d97-9213-39d30cc0aa79}</Implicit_Jitter_Distribution>
     <LibraryReferences>{db16b669-0448-4b3b-981f-760ea4bab6f7}</LibraryReferences>
+    <Released>false</Released>
+    <Title>SimpleTypeTest</Title>
+    <DefaultNamespace>SimpleTypeTest</DefaultNamespace>
+    <Placeholder>SimpleTypeTest</Placeholder>
+    <ProjectVersion>0.1.0</ProjectVersion>
+    <Company>TcAnalyticsGo</Company>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="Programs\Main.TcPOU">
+    <Compile Include="Programs\SimpleTypeTest.TcPOU">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Tasks\PlcTask.TcTTO">
@@ -53,13 +59,19 @@
   <ProjectExtensions>
     <PlcProjectOptions>
       <XmlArchive>
-  <Data>
-    <o xml:space="preserve" t="OptionKey">
+        <Data>
+          <o xml:space="preserve" t="OptionKey">
       <v n="Name">"&lt;ProjectRoot&gt;"</v>
       <d n="SubKeys" t="Hashtable" ckt="String" cvt="OptionKey">
         <v>{192FAD59-8248-4824-A8DE-9177C94C195A}</v>
         <o>
           <v n="Name">"{192FAD59-8248-4824-A8DE-9177C94C195A}"</v>
+          <d n="SubKeys" t="Hashtable" />
+          <d n="Values" t="Hashtable" />
+        </o>
+        <v>{246001F4-279D-43AC-B241-948EB31120E1}</v>
+        <o>
+          <v n="Name">"{246001F4-279D-43AC-B241-948EB31120E1}"</v>
           <d n="SubKeys" t="Hashtable" />
           <d n="Values" t="Hashtable" />
         </o>
@@ -115,14 +127,14 @@
       </d>
       <d n="Values" t="Hashtable" />
     </o>
-  </Data>
-  <TypeList>
-    <Type n="Boolean">System.Boolean</Type>
-    <Type n="Hashtable">System.Collections.Hashtable</Type>
-    <Type n="OptionKey">{54dd0eac-a6d8-46f2-8c27-2f43c7e49861}</Type>
-    <Type n="String">System.String</Type>
-  </TypeList>
-</XmlArchive>
+        </Data>
+        <TypeList>
+          <Type n="Boolean">System.Boolean</Type>
+          <Type n="Hashtable">System.Collections.Hashtable</Type>
+          <Type n="OptionKey">{54dd0eac-a6d8-46f2-8c27-2f43c7e49861}</Type>
+          <Type n="String">System.String</Type>
+        </TypeList>
+      </XmlArchive>
     </PlcProjectOptions>
   </ProjectExtensions>
 </Project>

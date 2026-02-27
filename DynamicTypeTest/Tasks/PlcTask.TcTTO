@@ -5,7 +5,7 @@
     <CycleTime>10000</CycleTime>
     <Priority>20</Priority>
     <PouCall>
-      <Name>Main</Name>
+      <Name>DynamicTypeTest</Name>
     </PouCall>
     <TaskFBGuid>{1fee07f2-7ff5-4f91-9dd1-c86cf0c2475c}</TaskFBGuid>
     <Fb_init>{0d29a01e-cb6a-4c6a-a9c1-4da61ca2e808}</Fb_init>

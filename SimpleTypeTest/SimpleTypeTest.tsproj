@@ -10,7 +10,7 @@
 		</System>
 		<Plc>
 			<Project GUID="{B065C206-E1FC-415D-8A36-0C13098DA0A2}" Name="SimpleTypeTest" PrjFilePath="SimpleTypeTest.plcproj" TmcFilePath="SimpleTypeTest.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
-				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{97193D01-3480-68FE-CCED-75CEF1661F74}" TmcPath="SimpleTypeTest.tmc">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{B31F7762-0436-2037-6BE1-53A55596564F}" TmcPath="SimpleTypeTest.tmc">
 					<Name>SimpleTypeTest Instance</Name>
 					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
 					<Contexts>
@@ -98,7 +98,7 @@
 				<Config>
 					<StreamContextProps/>
 				</Config>
-				<Stream Id="#x02040001" oid="#x2040001" eventBased="false">
+				<Stream Id="#x02040007" oid="#x2040007" eventBased="false">
 					<Name>CyclicStream 1</Name>
 					<ImageId>439</ImageId>
 					<Config>
@@ -112,9 +112,9 @@
 						<QueueMessages>true</QueueMessages>
 						<MqttBuffersPerQueue>100</MqttBuffersPerQueue>
 						<MqttQueueInFile>false</MqttQueueInFile>
-						<MainTopic/>
+						<MainTopic>Devices/SimpleTypeTest</MainTopic>
 						<ClientID>199.4.42.250.1.1_SimpleTypeTest Instance - PlcTask (PLC)_CyclicStream 1_0x00000000</ClientID>
-						<SymbolNames>TWFpbi52YXJfYm9vbABNYWluLnZhcl9zaW50AE1haW4udmFyX2ludABNYWluLnZhcl9kaW50AE1haW4udmFyX2xpbnQATWFpbi52YXJfdXNpbnQATWFpbi52YXJfYnl0ZQBNYWluLnZhcl91aW50AE1haW4udmFyX3VkaW50AE1haW4udmFyX3VsaW50AE1haW4udmFyX3dvcmQATWFpbi52YXJfZHdvcmQATWFpbi52YXJfbHdvcmQATWFpbi52YXJfcmVhbABNYWluLnZhcl90aW1lAE1haW4udmFyX2xyZWFsAE1haW4udmFyX3N0cmluZwBNYWluLnZhcl9zdHJpbmdfc2hvcnQATWFpbi52YXJfc3RyaW5nX2xvbmcATWFpbi52YXJfd3N0cmluZwBNYWluLnZhcl93c3RyaW5nX3Nob3J0AE1haW4udmFyX3dzdHJpbmdfbG9uZwBNYWluLnZhcl9kYXRlAE1haW4udmFyX2RhdGVfYW5kX3RpbWUATWFpbi52YXJfdGltZV9vZl9kYXkATWFpbi52YXJfbHRpbWUATWFpbi52YXJfYXJyYXlfb2ZfYm9vbABNYWluLnZhcl9hcnJheV9vZl9zaW50AE1haW4udmFyX2FycmF5X29mX2ludABNYWluLnZhcl9hcnJheV9vZl9kaW50AE1haW4udmFyX2FycmF5X29mX2xpbnQATWFpbi52YXJfYXJyYXlfb2ZfdXNpbnQATWFpbi52YXJfYXJyYXlfb2ZfdWludABNYWluLnZhcl9hcnJheV9vZl91ZGludABNYWluLnZhcl9hcnJheV9vZl9ieXRlAE1haW4udmFyX2FycmF5X29mX3VsaW50AE1haW4udmFyX2FycmF5X29mX3dvcmQATWFpbi52YXJfYXJyYXlfb2ZfZHdvcmQATWFpbi52YXJfYXJyYXlfb2ZfbHdvcmQATWFpbi52YXJfYXJyYXlfb2ZfcmVhbABNYWluLnZhcl9hcnJheV9vZl9scmVhbABNYWluLnZhcl9hcnJheV9vZl9zdHJpbmcATWFpbi52YXJfYXJyYXlfb2Zfd3N0cmluZwBNYWluLnZhcl9hcnJheV9vZl90aW1lAA==</SymbolNames>
+						<SymbolNames>U2ltcGxlVHlwZVRlc3QudmFyX2Jvb2wAU2ltcGxlVHlwZVRlc3QudmFyX3NpbnQAU2ltcGxlVHlwZVRlc3QudmFyX2ludABTaW1wbGVUeXBlVGVzdC52YXJfZGludABTaW1wbGVUeXBlVGVzdC52YXJfbGludABTaW1wbGVUeXBlVGVzdC52YXJfdXNpbnQAU2ltcGxlVHlwZVRlc3QudmFyX2J5dGUAU2ltcGxlVHlwZVRlc3QudmFyX3VpbnQAU2ltcGxlVHlwZVRlc3QudmFyX3VkaW50AFNpbXBsZVR5cGVUZXN0LnZhcl91bGludABTaW1wbGVUeXBlVGVzdC52YXJfd29yZABTaW1wbGVUeXBlVGVzdC52YXJfZHdvcmQAU2ltcGxlVHlwZVRlc3QudmFyX2x3b3JkAFNpbXBsZVR5cGVUZXN0LnZhcl9yZWFsAFNpbXBsZVR5cGVUZXN0LnZhcl90aW1lAFNpbXBsZVR5cGVUZXN0LnZhcl9scmVhbABTaW1wbGVUeXBlVGVzdC52YXJfc3RyaW5nAFNpbXBsZVR5cGVUZXN0LnZhcl9zdHJpbmdfc2hvcnQAU2ltcGxlVHlwZVRlc3QudmFyX3N0cmluZ19sb25nAFNpbXBsZVR5cGVUZXN0LnZhcl93c3RyaW5nAFNpbXBsZVR5cGVUZXN0LnZhcl93c3RyaW5nX3Nob3J0AFNpbXBsZVR5cGVUZXN0LnZhcl93c3RyaW5nX2xvbmcAU2ltcGxlVHlwZVRlc3QudmFyX2RhdGUAU2ltcGxlVHlwZVRlc3QudmFyX2RhdGVfYW5kX3RpbWUAU2ltcGxlVHlwZVRlc3QudmFyX3RpbWVfb2ZfZGF5AFNpbXBsZVR5cGVUZXN0LnZhcl9sdGltZQBTaW1wbGVUeXBlVGVzdC52YXJfYXJyYXlfb2ZfYm9vbABTaW1wbGVUeXBlVGVzdC52YXJfYXJyYXlfb2Zfc2ludABTaW1wbGVUeXBlVGVzdC52YXJfYXJyYXlfb2ZfaW50AFNpbXBsZVR5cGVUZXN0LnZhcl9hcnJheV9vZl9kaW50AFNpbXBsZVR5cGVUZXN0LnZhcl9hcnJheV9vZl9saW50AFNpbXBsZVR5cGVUZXN0LnZhcl9hcnJheV9vZl91c2ludABTaW1wbGVUeXBlVGVzdC52YXJfYXJyYXlfb2ZfdWludABTaW1wbGVUeXBlVGVzdC52YXJfYXJyYXlfb2ZfdWRpbnQAU2ltcGxlVHlwZVRlc3QudmFyX2FycmF5X29mX2J5dGUAU2ltcGxlVHlwZVRlc3QudmFyX2FycmF5X29mX3VsaW50AFNpbXBsZVR5cGVUZXN0LnZhcl9hcnJheV9vZl93b3JkAFNpbXBsZVR5cGVUZXN0LnZhcl9hcnJheV9vZl9kd29yZABTaW1wbGVUeXBlVGVzdC52YXJfYXJyYXlfb2ZfbHdvcmQAU2ltcGxlVHlwZVRlc3QudmFyX2FycmF5X29mX3JlYWwAU2ltcGxlVHlwZVRlc3QudmFyX2FycmF5X29mX2xyZWFsAFNpbXBsZVR5cGVUZXN0LnZhcl9hcnJheV9vZl9zdHJpbmcAU2ltcGxlVHlwZVRlc3QudmFyX2FycmF5X29mX3dzdHJpbmcAU2ltcGxlVHlwZVRlc3QudmFyX2FycmF5X29mX3RpbWUA</SymbolNames>
 						<StreamProps/>
 						<VnImageName/>
 						<EnableVnImageLogging>false</EnableVnImageLogging>
